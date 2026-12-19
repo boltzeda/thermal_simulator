@@ -1,0 +1,221 @@
+{
+  "stackup": [
+    {
+      "name": "F.Cu",
+      "type": "Copper",
+      "thickness": 0.035,
+      "z_bottom": 0,
+      "z_top": 0.035,
+      "material": "Copper"
+    },
+    {
+      "name": "F.Cu/next",
+      "type": "Dielectric",
+      "thickness": 1.53,
+      "z_bottom": 0.035,
+      "z_top": 1.565,
+      "material": "FR4"
+    },
+    {
+      "name": "B.Cu",
+      "type": "Copper",
+      "thickness": 0.035,
+      "z_bottom": 1.565,
+      "z_top": 1.5999999999999999,
+      "material": "Copper"
+    }
+  ],
+  "outline": {
+    "min_x": 123.744,
+    "max_x": 152.0,
+    "min_y": 87.9388,
+    "max_y": 112.0,
+    "width": 28.256,
+    "height": 24.0612
+  },
+  "components": [
+    {
+      "ref": "R1",
+      "type": "Resistor_SMD:R_0603_1608Metric",
+      "x": 136.0,
+      "y": 94.0,
+      "rotation": -90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.825,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.825,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "J3",
+      "type": "Connector_PinSocket_1.27mm:PinSocket_1x02_P1.27mm_Vertical",
+      "x": 134.73,
+      "y": 107.0,
+      "rotation": 90.0,
+      "width": 2.47,
+      "height": 1.2,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 1.27,
+          "width": 1.0,
+          "height": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "type": "Resistor_SMD:R_0603_1608Metric",
+      "x": 141.825,
+      "y": 99.0,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.825,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.825,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "J1",
+      "type": "Connector_PinSocket_1.27mm:PinSocket_1x02_P1.27mm_Vertical",
+      "x": 128.744,
+      "y": 92.9388,
+      "rotation": 0,
+      "width": 1.2,
+      "height": 2.47,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 1.27,
+          "width": 1.0,
+          "height": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "Q1",
+      "type": "Package_TO_SOT_THT:TO-92_Inline",
+      "x": 134.7478,
+      "y": 100.5,
+      "rotation": 0,
+      "width": 3.79,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.05,
+          "height": 1.5
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 1.27,
+          "y": 0.0,
+          "width": 1.05,
+          "height": 1.5
+        },
+        {
+          "num": "3",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 0.0,
+          "width": 1.05,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "J2",
+      "type": "Connector_PinSocket_1.27mm:PinSocket_1x02_P1.27mm_Vertical",
+      "x": 147.0,
+      "y": 99.23,
+      "rotation": 0,
+      "width": 1.2,
+      "height": 2.47,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 1.27,
+          "width": 1.0,
+          "height": 1.0
+        }
+      ]
+    }
+  ]
+}

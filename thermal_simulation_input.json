@@ -1,0 +1,6 @@
+{
+  "experiment_id": "4a210dd046cf4d21cc216ede",
+  "user_id": "4a210dd046cf4d21cc216ead",
+  "Pcb_Board_File": "./pcb_board.kicad_pcb",
+  "Power_Map_File": "./power_map.json"
+}

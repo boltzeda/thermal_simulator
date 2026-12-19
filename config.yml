@@ -1,0 +1,5 @@
+config:
+  user_id: "divya"
+  Pcb_Board_File: "/app/tutorial file.kicad_pcb"
+  Power_Map_File: "/app/tutorial_power_map.json"
+  experiment_id: "527f1f77bcf86cd799439011"

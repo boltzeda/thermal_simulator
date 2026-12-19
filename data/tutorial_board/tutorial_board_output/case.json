@@ -1,0 +1,111 @@
+{
+  "Simulation": {
+    "mesh": "/home/boltzmann6/chip_design/warp_thermal_solver/data/tutorial_board/tutorial_board_output/tutorial_board.msh",
+    "Post File": "/home/boltzmann6/chip_design/warp_thermal_solver/data/tutorial_board/tutorial_board_output/results.vtu",
+    "linear_solver": "auto",
+    "mesh_scale": 0.001
+  },
+  "Materials": {
+    "FR4": {
+      "name": "FR4",
+      "heat_conductivity": 0.3
+    },
+    "Copper": {
+      "name": "Copper",
+      "heat_conductivity": 398.0
+    },
+    "Silicon": {
+      "name": "Silicon",
+      "heat_conductivity": 148.0
+    },
+    "Air": {
+      "name": "Air",
+      "heat_conductivity": 0.026
+    }
+  },
+  "Bodies": [
+    {
+      "name": "FR4 Layers",
+      "target_bodies": [
+        1
+      ],
+      "material": "FR4"
+    },
+    {
+      "name": "Copper Layers",
+      "target_bodies": [
+        2
+      ],
+      "material": "Copper"
+    },
+    {
+      "name": "Component R1",
+      "target_bodies": [
+        3
+      ],
+      "material": "Silicon",
+      "body_force": 1
+    },
+    {
+      "name": "Component J3",
+      "target_bodies": [
+        4
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R2",
+      "target_bodies": [
+        5
+      ],
+      "material": "Silicon",
+      "body_force": 2
+    },
+    {
+      "name": "Component J1",
+      "target_bodies": [
+        6
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component Q1",
+      "target_bodies": [
+        7
+      ],
+      "material": "Silicon",
+      "body_force": 3
+    },
+    {
+      "name": "Component J2",
+      "target_bodies": [
+        8
+      ],
+      "material": "Silicon"
+    }
+  ],
+  "BodyForces": [
+    {
+      "id": 1,
+      "name": "Source_R1",
+      "heat_source": 3281378.17883511
+    },
+    {
+      "id": 2,
+      "name": "Source_R2",
+      "heat_source": 3281378.1788351103
+    },
+    {
+      "id": 3,
+      "name": "Source_Q1",
+      "heat_source": 77603600.80707745
+    }
+  ],
+  "Boundaries": [
+    {
+      "id": 101,
+      "heat_transfer_coefficient": 10.0,
+      "external_temperature": 298.15
+    }
+  ]
+}

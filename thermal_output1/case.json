@@ -1,0 +1,1346 @@
+{
+  "Simulation": {
+    "mesh": "/home/boltzmann6/chip_design/warp_thermal_solver/thermal_output1/ai-camera.msh",
+    "Post File": "/home/boltzmann6/chip_design/warp_thermal_solver/thermal_output1/results.vtu",
+    "linear_solver": "auto",
+    "mesh_scale": 0.001
+  },
+  "Materials": {
+    "FR4": {
+      "name": "FR4",
+      "heat_conductivity": 0.3
+    },
+    "Copper": {
+      "name": "Copper",
+      "heat_conductivity": 398.0
+    },
+    "Silicon": {
+      "name": "Silicon",
+      "heat_conductivity": 148.0
+    },
+    "Air": {
+      "name": "Air",
+      "heat_conductivity": 0.026
+    }
+  },
+  "Bodies": [
+    {
+      "name": "FR4 Layers",
+      "target_bodies": [
+        1
+      ],
+      "material": "FR4"
+    },
+    {
+      "name": "Copper Layers",
+      "target_bodies": [
+        2
+      ],
+      "material": "Copper"
+    },
+    {
+      "name": "Component H4",
+      "target_bodies": [
+        3
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component H1",
+      "target_bodies": [
+        4
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP20",
+      "target_bodies": [
+        5
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component REF**",
+      "target_bodies": [
+        6
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP1",
+      "target_bodies": [
+        7
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R13",
+      "target_bodies": [
+        8
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component SW2",
+      "target_bodies": [
+        9
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component L1",
+      "target_bodies": [
+        10
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C33",
+      "target_bodies": [
+        11
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D6",
+      "target_bodies": [
+        12
+      ],
+      "material": "Silicon",
+      "body_force": 1
+    },
+    {
+      "name": "Component R25",
+      "target_bodies": [
+        13
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D4",
+      "target_bodies": [
+        14
+      ],
+      "material": "Silicon",
+      "body_force": 2
+    },
+    {
+      "name": "Component TP30",
+      "target_bodies": [
+        15
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP27",
+      "target_bodies": [
+        16
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D11",
+      "target_bodies": [
+        17
+      ],
+      "material": "Silicon",
+      "body_force": 3
+    },
+    {
+      "name": "Component TP8",
+      "target_bodies": [
+        18
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP16",
+      "target_bodies": [
+        19
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP19",
+      "target_bodies": [
+        20
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP4",
+      "target_bodies": [
+        21
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP24",
+      "target_bodies": [
+        22
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component SW4",
+      "target_bodies": [
+        23
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP3",
+      "target_bodies": [
+        24
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D10",
+      "target_bodies": [
+        25
+      ],
+      "material": "Silicon",
+      "body_force": 4
+    },
+    {
+      "name": "Component TP13",
+      "target_bodies": [
+        26
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component J1",
+      "target_bodies": [
+        27
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C14",
+      "target_bodies": [
+        28
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D15",
+      "target_bodies": [
+        29
+      ],
+      "material": "Silicon",
+      "body_force": 5
+    },
+    {
+      "name": "Component U13",
+      "target_bodies": [
+        30
+      ],
+      "material": "Silicon",
+      "body_force": 6
+    },
+    {
+      "name": "Component D9",
+      "target_bodies": [
+        31
+      ],
+      "material": "Silicon",
+      "body_force": 7
+    },
+    {
+      "name": "Component D3",
+      "target_bodies": [
+        32
+      ],
+      "material": "Silicon",
+      "body_force": 8
+    },
+    {
+      "name": "Component TP23",
+      "target_bodies": [
+        33
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C37",
+      "target_bodies": [
+        34
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U1",
+      "target_bodies": [
+        35
+      ],
+      "material": "Silicon",
+      "body_force": 9
+    },
+    {
+      "name": "Component C2",
+      "target_bodies": [
+        36
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component RV2",
+      "target_bodies": [
+        37
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component J6",
+      "target_bodies": [
+        38
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP10",
+      "target_bodies": [
+        39
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP29",
+      "target_bodies": [
+        40
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP21",
+      "target_bodies": [
+        41
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP25",
+      "target_bodies": [
+        42
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP22",
+      "target_bodies": [
+        43
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D14",
+      "target_bodies": [
+        44
+      ],
+      "material": "Silicon",
+      "body_force": 10
+    },
+    {
+      "name": "Component TP17",
+      "target_bodies": [
+        45
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP2",
+      "target_bodies": [
+        46
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP9",
+      "target_bodies": [
+        47
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R5",
+      "target_bodies": [
+        48
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP15",
+      "target_bodies": [
+        49
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP5",
+      "target_bodies": [
+        50
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP28",
+      "target_bodies": [
+        51
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D12",
+      "target_bodies": [
+        52
+      ],
+      "material": "Silicon",
+      "body_force": 11
+    },
+    {
+      "name": "Component SW1",
+      "target_bodies": [
+        53
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component SW3",
+      "target_bodies": [
+        54
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP6",
+      "target_bodies": [
+        55
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component J5",
+      "target_bodies": [
+        56
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component J2",
+      "target_bodies": [
+        57
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component G***",
+      "target_bodies": [
+        58
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP7",
+      "target_bodies": [
+        59
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D13",
+      "target_bodies": [
+        60
+      ],
+      "material": "Silicon",
+      "body_force": 12
+    },
+    {
+      "name": "Component RV1",
+      "target_bodies": [
+        61
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component H2",
+      "target_bodies": [
+        62
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component J4",
+      "target_bodies": [
+        63
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R27",
+      "target_bodies": [
+        64
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP14",
+      "target_bodies": [
+        65
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D8",
+      "target_bodies": [
+        66
+      ],
+      "material": "Silicon",
+      "body_force": 13
+    },
+    {
+      "name": "Component Q7",
+      "target_bodies": [
+        67
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP12",
+      "target_bodies": [
+        68
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component H3",
+      "target_bodies": [
+        69
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R15",
+      "target_bodies": [
+        70
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component Q6",
+      "target_bodies": [
+        71
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP11",
+      "target_bodies": [
+        72
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R26",
+      "target_bodies": [
+        73
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component TP26",
+      "target_bodies": [
+        74
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U5",
+      "target_bodies": [
+        75
+      ],
+      "material": "Silicon",
+      "body_force": 14
+    },
+    {
+      "name": "Component TP18",
+      "target_bodies": [
+        76
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component J3",
+      "target_bodies": [
+        77
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component Q5",
+      "target_bodies": [
+        78
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C4",
+      "target_bodies": [
+        79
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component L2",
+      "target_bodies": [
+        80
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C29",
+      "target_bodies": [
+        81
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C3",
+      "target_bodies": [
+        82
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R16",
+      "target_bodies": [
+        83
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R2",
+      "target_bodies": [
+        84
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U11",
+      "target_bodies": [
+        85
+      ],
+      "material": "Silicon",
+      "body_force": 15
+    },
+    {
+      "name": "Component C18",
+      "target_bodies": [
+        86
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component Y1",
+      "target_bodies": [
+        87
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C22",
+      "target_bodies": [
+        88
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C36",
+      "target_bodies": [
+        89
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D2",
+      "target_bodies": [
+        90
+      ],
+      "material": "Silicon",
+      "body_force": 16
+    },
+    {
+      "name": "Component R28",
+      "target_bodies": [
+        91
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C5",
+      "target_bodies": [
+        92
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C25",
+      "target_bodies": [
+        93
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C30",
+      "target_bodies": [
+        94
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C20",
+      "target_bodies": [
+        95
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component Q1",
+      "target_bodies": [
+        96
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C8",
+      "target_bodies": [
+        97
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R4",
+      "target_bodies": [
+        98
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R9",
+      "target_bodies": [
+        99
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C40",
+      "target_bodies": [
+        100
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C23",
+      "target_bodies": [
+        101
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R23",
+      "target_bodies": [
+        102
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C10",
+      "target_bodies": [
+        103
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component L3",
+      "target_bodies": [
+        104
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R17",
+      "target_bodies": [
+        105
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U9",
+      "target_bodies": [
+        106
+      ],
+      "material": "Silicon",
+      "body_force": 17
+    },
+    {
+      "name": "Component R14",
+      "target_bodies": [
+        107
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R21",
+      "target_bodies": [
+        108
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C11",
+      "target_bodies": [
+        109
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component JP1",
+      "target_bodies": [
+        110
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R19",
+      "target_bodies": [
+        111
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C28",
+      "target_bodies": [
+        112
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R12",
+      "target_bodies": [
+        113
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C21",
+      "target_bodies": [
+        114
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U4",
+      "target_bodies": [
+        115
+      ],
+      "material": "Silicon",
+      "body_force": 18
+    },
+    {
+      "name": "Component C32",
+      "target_bodies": [
+        116
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R20",
+      "target_bodies": [
+        117
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component JP2",
+      "target_bodies": [
+        118
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U3",
+      "target_bodies": [
+        119
+      ],
+      "material": "Silicon",
+      "body_force": 19
+    },
+    {
+      "name": "Component U12",
+      "target_bodies": [
+        120
+      ],
+      "material": "Silicon",
+      "body_force": 20
+    },
+    {
+      "name": "Component C35",
+      "target_bodies": [
+        121
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U7",
+      "target_bodies": [
+        122
+      ],
+      "material": "Silicon",
+      "body_force": 21
+    },
+    {
+      "name": "Component R22",
+      "target_bodies": [
+        123
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D1",
+      "target_bodies": [
+        124
+      ],
+      "material": "Silicon",
+      "body_force": 22
+    },
+    {
+      "name": "Component Q2",
+      "target_bodies": [
+        125
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R10",
+      "target_bodies": [
+        126
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R11",
+      "target_bodies": [
+        127
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D7",
+      "target_bodies": [
+        128
+      ],
+      "material": "Silicon",
+      "body_force": 23
+    },
+    {
+      "name": "Component C27",
+      "target_bodies": [
+        129
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R29",
+      "target_bodies": [
+        130
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R24",
+      "target_bodies": [
+        131
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C15",
+      "target_bodies": [
+        132
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C7",
+      "target_bodies": [
+        133
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C16",
+      "target_bodies": [
+        134
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U6",
+      "target_bodies": [
+        135
+      ],
+      "material": "Silicon",
+      "body_force": 24
+    },
+    {
+      "name": "Component C34",
+      "target_bodies": [
+        136
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R6",
+      "target_bodies": [
+        137
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C12",
+      "target_bodies": [
+        138
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C9",
+      "target_bodies": [
+        139
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C19",
+      "target_bodies": [
+        140
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C17",
+      "target_bodies": [
+        141
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U10",
+      "target_bodies": [
+        142
+      ],
+      "material": "Silicon",
+      "body_force": 25
+    },
+    {
+      "name": "Component R8",
+      "target_bodies": [
+        143
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C39",
+      "target_bodies": [
+        144
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component D5",
+      "target_bodies": [
+        145
+      ],
+      "material": "Silicon",
+      "body_force": 26
+    },
+    {
+      "name": "Component C26",
+      "target_bodies": [
+        146
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R3",
+      "target_bodies": [
+        147
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R7",
+      "target_bodies": [
+        148
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C1",
+      "target_bodies": [
+        149
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C24",
+      "target_bodies": [
+        150
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R18",
+      "target_bodies": [
+        151
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C6",
+      "target_bodies": [
+        152
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C13",
+      "target_bodies": [
+        153
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C38",
+      "target_bodies": [
+        154
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R30",
+      "target_bodies": [
+        155
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U8",
+      "target_bodies": [
+        156
+      ],
+      "material": "Silicon",
+      "body_force": 27
+    },
+    {
+      "name": "Component C41",
+      "target_bodies": [
+        157
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component Q3",
+      "target_bodies": [
+        158
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component U2",
+      "target_bodies": [
+        159
+      ],
+      "material": "Silicon",
+      "body_force": 28
+    },
+    {
+      "name": "Component Q8",
+      "target_bodies": [
+        160
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component C31",
+      "target_bodies": [
+        161
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component R1",
+      "target_bodies": [
+        162
+      ],
+      "material": "Silicon"
+    },
+    {
+      "name": "Component Q4",
+      "target_bodies": [
+        163
+      ],
+      "material": "Silicon"
+    }
+  ],
+  "BodyForces": [
+    {
+      "id": 1,
+      "name": "Source_D6",
+      "heat_source": 16406890.89417555
+    },
+    {
+      "id": 2,
+      "name": "Source_D4",
+      "heat_source": 16406890.894175552
+    },
+    {
+      "id": 3,
+      "name": "Source_D11",
+      "heat_source": 16406890.894175552
+    },
+    {
+      "id": 4,
+      "name": "Source_D10",
+      "heat_source": 16406890.894175552
+    },
+    {
+      "id": 5,
+      "name": "Source_D15",
+      "heat_source": 16406890.894175552
+    },
+    {
+      "id": 6,
+      "name": "Source_U13",
+      "heat_source": 94161958.56873819
+    },
+    {
+      "id": 7,
+      "name": "Source_D9",
+      "heat_source": 16406890.89417555
+    },
+    {
+      "id": 8,
+      "name": "Source_D3",
+      "heat_source": 16406890.894175552
+    },
+    {
+      "id": 9,
+      "name": "Source_U1",
+      "heat_source": 146198830.4093567
+    },
+    {
+      "id": 10,
+      "name": "Source_D14",
+      "heat_source": 16406890.894175552
+    },
+    {
+      "id": 11,
+      "name": "Source_D12",
+      "heat_source": 16406890.894175552
+    },
+    {
+      "id": 12,
+      "name": "Source_D13",
+      "heat_source": 16406890.894175552
+    },
+    {
+      "id": 13,
+      "name": "Source_D8",
+      "heat_source": 16406890.89417555
+    },
+    {
+      "id": 14,
+      "name": "Source_U5",
+      "heat_source": 3949819.4162154007
+    },
+    {
+      "id": 15,
+      "name": "Source_U11",
+      "heat_source": 552315.3057617533
+    },
+    {
+      "id": 16,
+      "name": "Source_D2",
+      "heat_source": 8116883.116883115
+    },
+    {
+      "id": 17,
+      "name": "Source_U9",
+      "heat_source": 20865936.358894102
+    },
+    {
+      "id": 18,
+      "name": "Source_U4",
+      "heat_source": 20865936.358894102
+    },
+    {
+      "id": 19,
+      "name": "Source_U3",
+      "heat_source": 9165622.804069534
+    },
+    {
+      "id": 20,
+      "name": "Source_U12",
+      "heat_source": 19493177.38791423
+    },
+    {
+      "id": 21,
+      "name": "Source_U7",
+      "heat_source": 19493177.38791423
+    },
+    {
+      "id": 22,
+      "name": "Source_D1",
+      "heat_source": 8116883.116883115
+    },
+    {
+      "id": 23,
+      "name": "Source_D7",
+      "heat_source": 8116883.116883116
+    },
+    {
+      "id": 24,
+      "name": "Source_U6",
+      "heat_source": 19493177.387914225
+    },
+    {
+      "id": 25,
+      "name": "Source_U10",
+      "heat_source": 19493177.38791423
+    },
+    {
+      "id": 26,
+      "name": "Source_D5",
+      "heat_source": 8116883.116883115
+    },
+    {
+      "id": 27,
+      "name": "Source_U8",
+      "heat_source": 20865936.358894102
+    },
+    {
+      "id": 28,
+      "name": "Source_U2",
+      "heat_source": 77972709.55165692
+    }
+  ],
+  "Boundaries": [
+    {
+      "id": 101,
+      "heat_transfer_coefficient": 10.0,
+      "external_temperature": 298.15
+    }
+  ]
+}

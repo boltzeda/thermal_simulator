@@ -1,0 +1,20 @@
+export USER_INPUT="{\"experiment_id\":\"4a210dd046cf4d21cc216ade\",\"user_id\":\"4a210dd046cf4d21cc216ead\",\"Pcb_Board_File\":\"users/chip_design/test_inputs/tutorial_file.kicad_pcb\"}"
+export TASK_NAME="thermal_simulation"
+export USER_INPUT="{\"experiment_id\":\"4a210dd046cf4d21cc216ede\",\"user_id\":\"4a210dd046cf4d21cc216ead\",\"Pcb_Board_File\":\"users/chip_design/test_inputs/tutorial_file.kicad_pcb\",\"Power_Map_File\":\"users/chip_design/test_inputs/tutorial_power_map.json\"}"
+export TASK_NAME="extract_components"
+
+export USER_INPUT="{\"experiment_id\":\"6aabbb685bf58033214b98ed\",\"user_id\":\"4a210dd046cf4d21cc216ead\",\"Pcb_Board_File\":\"users_test/693019365118d9b19ffdd725/test - 123/pcb_board.kicad_pcb\"}"
+export TASK_NAME="extract_components"
+
+export USER_INPUT="{\"experiment_id\":\"4a210dd046cf4d21cc256ade\",\"user_id\":\"4a210dd046cf4d21cc216ead\",\"Pcb_Board_File\":\"/home/boltzmann6/warp_thermal_solver/data/example/ESP_Switch__ESP_Switch.kicad_pcb\"}"
+export TASK_NAME="extract_components"
+
+export USER_INPUT="{\"experiment_id\":\"4a210dd046cf4d21cc256ade\",\"user_id\":\"4a210dd046cf4d21cc216ead\",\"Pcb_Board_File\":\"/home/boltzmann6/warp_thermal_solver/data/example/ESP_Switch__ESP_Switch.kicad_pcb\",\"Power_Map_File\":\"/home/boltzmann6/warp_thermal_solver/data/example/power_map.json\"}"
+export TASK_NAME="thermal_simulation"
+
+export USER_INPUT="{\"experiment_id\":\"6aad2123018c83eab089a880\",\"user_id\":\"4a210dd046cf4d21cc216ead\",\"Pcb_Board_File\":\"users_test/693019365118d9b19ffdd725/test/ESP_Switch__ESP_Switch.kicad_pcb\"}"
+export TASK_NAME="extract_components"
+
+
+export TASK_NAME="thermal_simulation"
+export USER_INPUT="{\"experiment_id\":\"6aad2123018c83eab089a880\",\"user_id\":\"4a210dd046cf4d21cc216ead\",\"Pcb_Board_File\":\"users_test/693019365118d9b19ffdd725/test/ESP_Switch__ESP_Switch.kicad_pcb\",\"Power_Map_File\":\"users/693019365118d9b19ffdd725/thermal_simulation/thermal_simulation/6aad2123018c83eab089a880/component_list.json\"}"

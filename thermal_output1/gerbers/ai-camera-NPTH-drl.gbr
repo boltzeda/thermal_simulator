@@ -1,0 +1,40 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.6-9.0.6~ubuntu25.10.1*%
+%TF.CreationDate,2026-02-09T05:07:34+00:00*%
+%TF.ProjectId,ai-camera,61692d63-616d-4657-9261-2e6b69636164,rev?*%
+%TF.SameCoordinates,PX5a995c0PY2aea540*%
+%TF.FileFunction,NonPlated,1,4,NPTH,Drill*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.6-9.0.6~ubuntu25.10.1) date 2026-02-09 05:07:34*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,ComponentDrill*%
+%ADD10C,0.990600*%
+%TD*%
+%TA.AperFunction,ComponentDrill*%
+%ADD11C,1.400000*%
+%TD*%
+%TA.AperFunction,ComponentDrill*%
+%ADD12C,2.300000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,J3*%
+X103190000Y-105000000D03*
+X110810000Y-103984000D03*
+X110810000Y-106016000D03*
+D11*
+%TO.C,SW4*%
+X121400000Y-52500000D03*
+X128600000Y-52500000D03*
+%TO.C,SW1*%
+X132400000Y-52500000D03*
+X139600000Y-52500000D03*
+D12*
+%TO.C,REF\u002A\u002A*%
+X119000000Y-67000000D03*
+X141000000Y-67000000D03*
+M02*

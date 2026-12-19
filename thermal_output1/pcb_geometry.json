@@ -1,0 +1,5943 @@
+{
+  "stackup": [
+    {
+      "name": "F.Cu",
+      "type": "Copper",
+      "thickness": 0.035,
+      "z_bottom": 0,
+      "z_top": 0.035,
+      "material": "Copper"
+    },
+    {
+      "name": "F.Cu/next",
+      "type": "Dielectric",
+      "thickness": 0.48666666666666664,
+      "z_bottom": 0.035,
+      "z_top": 0.5216666666666666,
+      "material": "FR4"
+    },
+    {
+      "name": "In1.Cu",
+      "type": "Copper",
+      "thickness": 0.035,
+      "z_bottom": 0.5216666666666666,
+      "z_top": 0.5566666666666666,
+      "material": "Copper"
+    },
+    {
+      "name": "In1.Cu/next",
+      "type": "Dielectric",
+      "thickness": 0.48666666666666664,
+      "z_bottom": 0.5566666666666666,
+      "z_top": 1.0433333333333332,
+      "material": "FR4"
+    },
+    {
+      "name": "In2.Cu",
+      "type": "Copper",
+      "thickness": 0.035,
+      "z_bottom": 1.0433333333333332,
+      "z_top": 1.0783333333333331,
+      "material": "Copper"
+    },
+    {
+      "name": "In2.Cu/next",
+      "type": "Dielectric",
+      "thickness": 0.48666666666666664,
+      "z_bottom": 1.0783333333333331,
+      "z_top": 1.5649999999999997,
+      "material": "FR4"
+    },
+    {
+      "name": "B.Cu",
+      "type": "Copper",
+      "thickness": 0.035,
+      "z_bottom": 1.5649999999999997,
+      "z_top": 1.5999999999999996,
+      "material": "Copper"
+    }
+  ],
+  "outline": {
+    "min_x": 92.75,
+    "max_x": 165.84,
+    "min_y": 42.5,
+    "max_y": 117.8,
+    "width": 73.09,
+    "height": 75.3
+  },
+  "components": [
+    {
+      "ref": "H4",
+      "type": "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",
+      "x": 100.0,
+      "y": 110.0,
+      "rotation": 0,
+      "width": 5.8,
+      "height": 5.8,
+      "pads": [
+        {
+          "num": "1",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 5.6,
+          "height": 5.6
+        },
+        {
+          "num": "1",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 5.6,
+          "height": 5.6
+        },
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 3.6,
+          "height": 3.6
+        }
+      ]
+    },
+    {
+      "ref": "H1",
+      "type": "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",
+      "x": 100.0,
+      "y": 50.0,
+      "rotation": 0,
+      "width": 5.8,
+      "height": 5.8,
+      "pads": [
+        {
+          "num": "1",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 5.6,
+          "height": 5.6
+        },
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 3.6,
+          "height": 3.6
+        },
+        {
+          "num": "1",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 5.6,
+          "height": 5.6
+        }
+      ]
+    },
+    {
+      "ref": "TP20",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 142.75,
+      "y": 79.775,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "REF**",
+      "type": "00-kiml-optical:ircut_filter_M12_30mm_noname",
+      "x": 130.0,
+      "y": 67.0,
+      "rotation": 0,
+      "width": 2.0,
+      "height": 2.0,
+      "pads": []
+    },
+    {
+      "ref": "TP1",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 146.736,
+      "y": 60.668,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "R13",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 120.675,
+      "y": 93.375,
+      "rotation": -90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "SW2",
+      "type": "Button_Switch_SMD:SW_SPST_TL3342",
+      "x": 160.0,
+      "y": 67.0,
+      "rotation": 90.0,
+      "width": 5.000000000000001,
+      "height": 8.2,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -3.15,
+          "y": -1.9,
+          "width": 1.7,
+          "height": 1.0
+        },
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 3.15,
+          "y": -1.9,
+          "width": 1.7,
+          "height": 1.0
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 3.15,
+          "y": 1.9,
+          "width": 1.7,
+          "height": 1.0
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": -3.15,
+          "y": 1.9,
+          "width": 1.7,
+          "height": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "L1",
+      "type": "Inductor_SMD:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "x": 101.35,
+      "y": 80.45,
+      "rotation": 90.0,
+      "width": 1.6,
+      "height": 3.4,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.025,
+          "y": 0.0,
+          "width": 1.15,
+          "height": 1.4
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.025,
+          "y": 0.0,
+          "width": 1.15,
+          "height": 1.4
+        }
+      ]
+    },
+    {
+      "ref": "C33",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 131.95,
+      "y": 108.525,
+      "rotation": 180.0,
+      "width": 1.72,
+      "height": 0.8200000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "D6",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 140.0,
+      "y": 90.0,
+      "rotation": 180.0,
+      "width": 2.6500000000000004,
+      "height": 1.1500000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "R25",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 142.08,
+      "y": 82.1,
+      "rotation": 0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "D4",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 104.225,
+      "y": 91.0,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "TP30",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 107.23,
+      "y": 88.67,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP27",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 117.35,
+      "y": 56.95,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "D11",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 112.5,
+      "y": 82.5,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "TP8",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 147.1,
+      "y": 74.25,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP16",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 115.67,
+      "y": 100.98,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP19",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 142.825,
+      "y": 76.225,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP4",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 106.2,
+      "y": 111.29,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP24",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 105.25,
+      "y": 79.84,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "SW4",
+      "type": "00-kiml-button-switch-tht:SW_PB_90deg_K2-1102AQ-H4CW-01",
+      "x": 125.0,
+      "y": 50.0,
+      "rotation": 180.0,
+      "width": 6.4,
+      "height": 1.9000000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -2.25,
+          "y": 0.0,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 2.25,
+          "y": 0.0,
+          "width": 1.7,
+          "height": 1.7
+        }
+      ]
+    },
+    {
+      "ref": "TP3",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 109.025,
+      "y": 111.275,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "D10",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 147.5,
+      "y": 82.5,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "TP13",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 146.975,
+      "y": 78.55,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "J1",
+      "type": "00-kiml-connector-jst:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal",
+      "x": 109.0,
+      "y": 97.0,
+      "rotation": -90.0,
+      "width": 3.6999999999999997,
+      "height": 3.2,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.0,
+          "y": -2.85,
+          "width": 1.0,
+          "height": 3.5
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.0,
+          "y": -2.85,
+          "width": 1.0,
+          "height": 3.5
+        }
+      ]
+    },
+    {
+      "ref": "C14",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 138.81,
+      "y": 82.1,
+      "rotation": 0,
+      "width": 1.72,
+      "height": 0.8200000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "D15",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 115.0,
+      "y": 47.5,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "U13",
+      "type": "00-kiml-optical:Broadcom_DFN-6_2x2mm_P0.65mm",
+      "x": 146.18,
+      "y": 57.85,
+      "rotation": 180.0,
+      "width": 2.95,
+      "height": 1.8000000000000003,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": -0.65,
+          "width": 1.175,
+          "height": 0.3
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 1.175,
+          "height": 0.3
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.65,
+          "width": 1.175,
+          "height": 0.3
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.65,
+          "width": 1.175,
+          "height": 0.3
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 1.175,
+          "height": 0.3
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": -0.65,
+          "width": 1.175,
+          "height": 0.3
+        }
+      ]
+    },
+    {
+      "ref": "D9",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 115.0,
+      "y": 85.0,
+      "rotation": 180.0,
+      "width": 2.6500000000000004,
+      "height": 1.1500000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "D3",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 107.275,
+      "y": 91.0,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "TP23",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 116.5,
+      "y": 106.35,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "C37",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 146.88,
+      "y": 56.05,
+      "rotation": 180.0,
+      "width": 1.72,
+      "height": 0.8200000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "U1",
+      "type": "Package_TO_SOT_SMD:SOT-23-6",
+      "x": 102.1,
+      "y": 84.45,
+      "rotation": 90.0,
+      "width": 2.7,
+      "height": 3.8,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "C2",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 112.2,
+      "y": 112.78,
+      "rotation": -90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "RV2",
+      "type": "00-kiml-potentiometer-tht:Potentiometer_Vishay_T73YP_Vertical",
+      "x": 110.0,
+      "y": 70.0,
+      "rotation": 180.0,
+      "width": 4.180000000000001,
+      "height": 6.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.06,
+          "y": 2.54,
+          "width": 1.44,
+          "height": 1.44
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 2.6,
+          "y": 0.0,
+          "width": 1.44,
+          "height": 1.44
+        },
+        {
+          "num": "3",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.06,
+          "y": -2.54,
+          "width": 1.44,
+          "height": 1.44
+        }
+      ]
+    },
+    {
+      "ref": "J6",
+      "type": "00-kiml-connector-fpc-ffc:Hirose_FH12-24S-0.5SH_1x24-1MP_P0.50mm_Horizontal",
+      "x": 130.0,
+      "y": 105.0,
+      "rotation": 180.0,
+      "width": 12.0,
+      "height": 1.5000000000000016,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -5.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": -5.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": -4.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "rect",
+          "x": -4.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "rect",
+          "x": -3.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": -3.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "7",
+          "type": "smd",
+          "shape": "rect",
+          "x": -2.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "8",
+          "type": "smd",
+          "shape": "rect",
+          "x": -2.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "9",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "10",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "11",
+          "type": "smd",
+          "shape": "rect",
+          "x": -0.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "12",
+          "type": "smd",
+          "shape": "rect",
+          "x": -0.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "13",
+          "type": "smd",
+          "shape": "rect",
+          "x": 0.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "14",
+          "type": "smd",
+          "shape": "rect",
+          "x": 0.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "15",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "16",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "17",
+          "type": "smd",
+          "shape": "rect",
+          "x": 2.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "18",
+          "type": "smd",
+          "shape": "rect",
+          "x": 2.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "19",
+          "type": "smd",
+          "shape": "rect",
+          "x": 3.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "20",
+          "type": "smd",
+          "shape": "rect",
+          "x": 3.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "21",
+          "type": "smd",
+          "shape": "rect",
+          "x": 4.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "22",
+          "type": "smd",
+          "shape": "rect",
+          "x": 4.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "23",
+          "type": "smd",
+          "shape": "rect",
+          "x": 5.25,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        },
+        {
+          "num": "24",
+          "type": "smd",
+          "shape": "rect",
+          "x": 5.75,
+          "y": -1.85,
+          "width": 0.3,
+          "height": 1.3
+        }
+      ]
+    },
+    {
+      "ref": "TP10",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 148.91,
+      "y": 87.9,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP29",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 104.6,
+      "y": 88.68,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP21",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 119.55,
+      "y": 106.35,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP25",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 108.275,
+      "y": 82.3,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP22",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 117.21,
+      "y": 109.11,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "D14",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 145.0,
+      "y": 47.5,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "TP17",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 119.29,
+      "y": 100.97,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP2",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 152.72,
+      "y": 51.44,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP9",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 136.34,
+      "y": 84.85,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "R5",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 111.2,
+      "y": 112.8,
+      "rotation": 90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "TP15",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 142.15,
+      "y": 86.075,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP5",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 147.35,
+      "y": 64.925,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "TP28",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 99.42,
+      "y": 76.13,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "D12",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 147.5,
+      "y": 50.0,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "SW1",
+      "type": "00-kiml-button-switch-tht:SW_PB_90deg_K2-1102AQ-H4CW-01",
+      "x": 136.0,
+      "y": 50.0,
+      "rotation": 180.0,
+      "width": 6.4,
+      "height": 1.9000000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -2.25,
+          "y": 0.0,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 2.25,
+          "y": 0.0,
+          "width": 1.7,
+          "height": 1.7
+        }
+      ]
+    },
+    {
+      "ref": "SW3",
+      "type": "Button_Switch_SMD:SW_SPST_TL3342",
+      "x": 160.0,
+      "y": 58.0,
+      "rotation": 90.0,
+      "width": 5.000000000000001,
+      "height": 8.2,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 3.15,
+          "y": -1.9,
+          "width": 1.7,
+          "height": 1.0
+        },
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -3.15,
+          "y": -1.9,
+          "width": 1.7,
+          "height": 1.0
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": -3.15,
+          "y": 1.9,
+          "width": 1.7,
+          "height": 1.0
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 3.15,
+          "y": 1.9,
+          "width": 1.7,
+          "height": 1.0
+        }
+      ]
+    },
+    {
+      "ref": "TP6",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 147.025,
+      "y": 69.825,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "J5",
+      "type": "00-kiml-connector-amphenol:10114829-10102LF",
+      "x": 111.0,
+      "y": 79.0,
+      "rotation": -90.0,
+      "width": 2.25,
+      "height": 1.0,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.5,
+          "y": 0.625,
+          "width": 0.8,
+          "height": 0.8
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.5,
+          "y": -0.625,
+          "width": 0.8,
+          "height": 0.8
+        }
+      ]
+    },
+    {
+      "ref": "J2",
+      "type": "00-kiml-connector-usb:USB_Micro-B_Amphenol_10118194_Horizontal",
+      "x": 97.75,
+      "y": 84.75,
+      "rotation": -90.0,
+      "width": 4.3500000000000005,
+      "height": 8.09,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.3,
+          "y": -1.4,
+          "width": 0.4,
+          "height": 1.35
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": -0.65,
+          "y": -1.4,
+          "width": 0.4,
+          "height": 1.35
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": 0.0,
+          "y": -1.4,
+          "width": 0.4,
+          "height": 1.35
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "rect",
+          "x": 0.65,
+          "y": -1.4,
+          "width": 0.4,
+          "height": 1.35
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.3,
+          "y": -1.4,
+          "width": 0.4,
+          "height": 1.35
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.0,
+          "y": 1.3,
+          "width": 1.5,
+          "height": 1.55
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": 2.9,
+          "y": 1.3,
+          "width": 1.2,
+          "height": 1.55
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.0,
+          "y": 1.3,
+          "width": 1.5,
+          "height": 1.55
+        },
+        {
+          "num": "6",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": -3.5,
+          "y": 1.3,
+          "width": 0.89,
+          "height": 1.55
+        },
+        {
+          "num": "6",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.5,
+          "y": -1.4,
+          "width": 1.25,
+          "height": 0.95
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": -2.9,
+          "y": 1.3,
+          "width": 1.2,
+          "height": 1.55
+        },
+        {
+          "num": "6",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": -2.5,
+          "y": -1.4,
+          "width": 1.25,
+          "height": 0.95
+        },
+        {
+          "num": "6",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 3.5,
+          "y": 1.3,
+          "width": 0.89,
+          "height": 1.55
+        }
+      ]
+    },
+    {
+      "ref": "G***",
+      "type": "00-kiml-maxlab-logos:maxlab_logo_full_25mm",
+      "x": 145.8,
+      "y": 95.6,
+      "rotation": 0,
+      "width": 2.0,
+      "height": 2.0,
+      "pads": []
+    },
+    {
+      "ref": "TP7",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 160.84,
+      "y": 76.81,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "D13",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 112.5,
+      "y": 50.0,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "RV1",
+      "type": "00-kiml-potentiometer-tht:Potentiometer_Vishay_T73YP_Vertical",
+      "x": 102.0,
+      "y": 70.0,
+      "rotation": 180.0,
+      "width": 4.180000000000001,
+      "height": 6.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.06,
+          "y": 2.54,
+          "width": 1.44,
+          "height": 1.44
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 2.6,
+          "y": 0.0,
+          "width": 1.44,
+          "height": 1.44
+        },
+        {
+          "num": "3",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.06,
+          "y": -2.54,
+          "width": 1.44,
+          "height": 1.44
+        }
+      ]
+    },
+    {
+      "ref": "H2",
+      "type": "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",
+      "x": 160.0,
+      "y": 50.0,
+      "rotation": 0,
+      "width": 5.8,
+      "height": 5.8,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 3.6,
+          "height": 3.6
+        },
+        {
+          "num": "1",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 5.6,
+          "height": 5.6
+        },
+        {
+          "num": "1",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 5.6,
+          "height": 5.6
+        }
+      ]
+    },
+    {
+      "ref": "J4",
+      "type": "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical",
+      "x": 151.725,
+      "y": 55.575,
+      "rotation": 0,
+      "width": 4.44,
+      "height": 24.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 0.0,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "3",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 2.54,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "4",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 2.54,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "5",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 5.08,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "6",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 5.08,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "7",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 7.62,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "8",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 7.62,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "9",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 10.16,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "10",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 10.16,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "11",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 12.7,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "12",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 12.7,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "13",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 15.24,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "14",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 15.24,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "15",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 17.78,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "16",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 17.78,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "17",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 20.32,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "18",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 20.32,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "19",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 0.0,
+          "y": 22.86,
+          "width": 1.7,
+          "height": 1.7
+        },
+        {
+          "num": "20",
+          "type": "thru_hole",
+          "shape": "oval",
+          "x": 2.54,
+          "y": 22.86,
+          "width": 1.7,
+          "height": 1.7
+        }
+      ]
+    },
+    {
+      "ref": "R27",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 139.45,
+      "y": 88.675,
+      "rotation": 180.0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "TP14",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 117.34,
+      "y": 60.63,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "D8",
+      "type": "LED_SMD:LED_0603_1608Metric",
+      "x": 145.0,
+      "y": 85.0,
+      "rotation": 180.0,
+      "width": 2.6500000000000004,
+      "height": 1.1500000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.7875,
+          "y": 0.0,
+          "width": 0.875,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "Q7",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 118.2125,
+      "y": 96.075,
+      "rotation": 180.0,
+      "width": 3.5500000000000007,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "TP12",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 145.12,
+      "y": 91.47,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "H3",
+      "type": "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",
+      "x": 160.0,
+      "y": 110.0,
+      "rotation": 0,
+      "width": 5.8,
+      "height": 5.8,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 3.6,
+          "height": 3.6
+        },
+        {
+          "num": "1",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 5.6,
+          "height": 5.6
+        },
+        {
+          "num": "1",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 5.6,
+          "height": 5.6
+        }
+      ]
+    },
+    {
+      "ref": "R15",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 120.7,
+      "y": 96.85,
+      "rotation": -90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "Q6",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 118.2,
+      "y": 92.6,
+      "rotation": 180.0,
+      "width": 3.5500000000000007,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "TP11",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 151.94,
+      "y": 87.96,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "R26",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 154.38,
+      "y": 97.73,
+      "rotation": 90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "TP26",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 116.15,
+      "y": 52.25,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "U5",
+      "type": "00-kiml-optical:BS612",
+      "x": 105.0,
+      "y": 59.0,
+      "rotation": 0,
+      "width": 7.1240000000000006,
+      "height": 7.107696,
+      "pads": [
+        {
+          "num": "1",
+          "type": "thru_hole",
+          "shape": "rect",
+          "x": 1.123152,
+          "y": 2.691848,
+          "width": 1.524,
+          "height": 1.524
+        },
+        {
+          "num": "2",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 2.7,
+          "y": 1.115,
+          "width": 1.524,
+          "height": 1.524
+        },
+        {
+          "num": "3",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": 2.7,
+          "y": -1.115,
+          "width": 1.524,
+          "height": 1.524
+        },
+        {
+          "num": "4",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -1.123152,
+          "y": -2.691848,
+          "width": 1.524,
+          "height": 1.524
+        },
+        {
+          "num": "5",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -2.7,
+          "y": -1.115,
+          "width": 1.524,
+          "height": 1.524
+        },
+        {
+          "num": "6",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -2.7,
+          "y": 1.115,
+          "width": 1.524,
+          "height": 1.524
+        }
+      ]
+    },
+    {
+      "ref": "TP18",
+      "type": "TestPoint:TestPoint_Pad_D1.5mm",
+      "x": 112.37,
+      "y": 56.55,
+      "rotation": 0,
+      "width": 1.7,
+      "height": 1.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.5,
+          "height": 1.5
+        }
+      ]
+    },
+    {
+      "ref": "J3",
+      "type": "Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical",
+      "x": 107.0,
+      "y": 105.0,
+      "rotation": 0,
+      "width": 6.0674,
+      "height": 2.2574,
+      "pads": [
+        {
+          "num": "1",
+          "type": "connect",
+          "shape": "circle",
+          "x": -2.54,
+          "y": 0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        },
+        {
+          "num": "2",
+          "type": "connect",
+          "shape": "circle",
+          "x": -1.27,
+          "y": 0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        },
+        {
+          "num": "3",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": 0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        },
+        {
+          "num": "4",
+          "type": "connect",
+          "shape": "circle",
+          "x": 1.27,
+          "y": 0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        },
+        {
+          "num": "5",
+          "type": "connect",
+          "shape": "circle",
+          "x": 2.54,
+          "y": 0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        },
+        {
+          "num": "6",
+          "type": "connect",
+          "shape": "circle",
+          "x": 2.54,
+          "y": -0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        },
+        {
+          "num": "7",
+          "type": "connect",
+          "shape": "circle",
+          "x": 1.27,
+          "y": -0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        },
+        {
+          "num": "8",
+          "type": "connect",
+          "shape": "circle",
+          "x": 0.0,
+          "y": -0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        },
+        {
+          "num": "9",
+          "type": "connect",
+          "shape": "circle",
+          "x": -1.27,
+          "y": -0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        },
+        {
+          "num": "10",
+          "type": "connect",
+          "shape": "circle",
+          "x": -2.54,
+          "y": -0.635,
+          "width": 0.7874,
+          "height": 0.7874
+        }
+      ]
+    },
+    {
+      "ref": "Q5",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 114.71,
+      "y": 64.59,
+      "rotation": 0,
+      "width": 3.5500000000000003,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "C4",
+      "type": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 103.45,
+      "y": 98.9,
+      "rotation": 90.0,
+      "width": 1.6500000000000001,
+      "height": 3.1,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        }
+      ]
+    },
+    {
+      "ref": "L2",
+      "type": "00-kiml-inductor-smd:L_Sunlord_SWPA40xxS",
+      "x": 121.73,
+      "y": 90.36,
+      "rotation": 0,
+      "width": 4.3,
+      "height": 3.9000000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.5,
+          "y": 0.0,
+          "width": 1.1,
+          "height": 3.7
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.5,
+          "y": 0.0,
+          "width": 1.1,
+          "height": 3.7
+        }
+      ]
+    },
+    {
+      "ref": "C29",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 136.79,
+      "y": 80.41,
+      "rotation": 90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C3",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 145.75,
+      "y": 105.25,
+      "rotation": 90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "R16",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 118.275,
+      "y": 88.125,
+      "rotation": 90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 112.28,
+      "y": 99.97,
+      "rotation": 180.0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "U11",
+      "type": "00-kiml-rf-module:ESP32-S3-WROOM-1",
+      "x": 151.72,
+      "y": 90.73,
+      "rotation": 90.0,
+      "width": 18.86,
+      "height": 19.2,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": 5.26,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": 3.99,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": 2.72,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": 1.45,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": 0.18,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": -1.09,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "7",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": -2.36,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "8",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": -3.63,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "9",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": -4.9,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "10",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": -6.17,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "11",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": -7.44,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "12",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": -8.71,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "13",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": -9.98,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "14",
+          "type": "smd",
+          "shape": "rect",
+          "x": -8.75,
+          "y": -11.25,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "15",
+          "type": "smd",
+          "shape": "rect",
+          "x": -6.985,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "16",
+          "type": "smd",
+          "shape": "rect",
+          "x": -5.715,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "17",
+          "type": "smd",
+          "shape": "rect",
+          "x": -4.445,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "18",
+          "type": "smd",
+          "shape": "rect",
+          "x": -3.175,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "19",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.905,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "20",
+          "type": "smd",
+          "shape": "rect",
+          "x": -0.635,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "21",
+          "type": "smd",
+          "shape": "rect",
+          "x": 0.635,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "22",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.905,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "23",
+          "type": "smd",
+          "shape": "rect",
+          "x": 3.175,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "24",
+          "type": "smd",
+          "shape": "rect",
+          "x": 4.445,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "25",
+          "type": "smd",
+          "shape": "rect",
+          "x": 5.715,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "26",
+          "type": "smd",
+          "shape": "rect",
+          "x": 6.985,
+          "y": -12.5,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "27",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": -11.25,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "28",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": -9.98,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "29",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": -8.71,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "30",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": -7.44,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "31",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": -6.17,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "32",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": -4.9,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "33",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": -3.63,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "34",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": -2.36,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "35",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": -1.09,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "36",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": 0.18,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "37",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": 1.45,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "38",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": 2.72,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "39",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": 3.99,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "40",
+          "type": "smd",
+          "shape": "rect",
+          "x": 8.75,
+          "y": 5.26,
+          "width": 1.5,
+          "height": 0.9
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -1.5,
+          "y": -1.76,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.5,
+          "y": -2.46,
+          "width": 3.9,
+          "height": 3.9
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -2.9,
+          "y": -1.76,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -2.2,
+          "y": -2.46,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -0.1,
+          "y": -1.76,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -2.2,
+          "y": -3.86,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -2.2,
+          "y": -1.06,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -0.8,
+          "y": -3.86,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -0.8,
+          "y": -2.46,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -0.1,
+          "y": -3.16,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -1.5,
+          "y": -3.16,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -0.8,
+          "y": -1.06,
+          "width": 0.6,
+          "height": 0.6
+        },
+        {
+          "num": "41",
+          "type": "thru_hole",
+          "shape": "circle",
+          "x": -2.9,
+          "y": -3.16,
+          "width": 0.6,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "C18",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 104.675,
+      "y": 75.875,
+      "rotation": 180.0,
+      "width": 1.72,
+      "height": 0.8200000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "Y1",
+      "type": "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm",
+      "x": 154.925,
+      "y": 106.025,
+      "rotation": -90.0,
+      "width": 2.0000000000000004,
+      "height": 3.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.25,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.8
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.25,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.8
+        }
+      ]
+    },
+    {
+      "ref": "C22",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 112.475,
+      "y": 75.1,
+      "rotation": 180.0,
+      "width": 2.6500000000000004,
+      "height": 1.1500000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C36",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 141.58,
+      "y": 70.61,
+      "rotation": -90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "D2",
+      "type": "Diode_SMD:D_SOD-123",
+      "x": 102.775,
+      "y": 90.125,
+      "rotation": 180.0,
+      "width": 4.4,
+      "height": 1.4000000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.65,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 1.2
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.65,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 1.2
+        }
+      ]
+    },
+    {
+      "ref": "R28",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 104.7,
+      "y": 74.825,
+      "rotation": 0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C5",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 107.87,
+      "y": 47.955,
+      "rotation": 180.0,
+      "width": 2.6500000000000004,
+      "height": 1.1500000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C25",
+      "type": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 111.65,
+      "y": 76.9,
+      "rotation": 180.0,
+      "width": 3.1,
+      "height": 1.6500000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        }
+      ]
+    },
+    {
+      "ref": "C30",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 156.62,
+      "y": 101.51,
+      "rotation": -90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "C20",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 124.75,
+      "y": 110.375,
+      "rotation": 90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "Q1",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 109.7125,
+      "y": 83.225,
+      "rotation": 0,
+      "width": 3.5500000000000003,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "C8",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 105.72,
+      "y": 54.58,
+      "rotation": 90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "R4",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 107.55,
+      "y": 95.475,
+      "rotation": 90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "R9",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 145.75,
+      "y": 109.125,
+      "rotation": 90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C40",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 129.26,
+      "y": 106.61,
+      "rotation": -90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "C23",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 124.44,
+      "y": 106.07,
+      "rotation": 90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "R23",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 140.8,
+      "y": 105.62,
+      "rotation": -90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C10",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 111.02,
+      "y": 53.3925,
+      "rotation": 180.0,
+      "width": 1.72,
+      "height": 0.8200000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "L3",
+      "type": "00-kiml-inductor-smd:L_Sunlord_SWPA40xxS",
+      "x": 136.24,
+      "y": 76.57,
+      "rotation": 90.0,
+      "width": 3.9000000000000004,
+      "height": 4.3,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.5,
+          "y": 0.0,
+          "width": 1.1,
+          "height": 3.7
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.5,
+          "y": 0.0,
+          "width": 1.1,
+          "height": 3.7
+        }
+      ]
+    },
+    {
+      "ref": "R17",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 108.35,
+      "y": 67.2,
+      "rotation": -90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "U9",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 127.275,
+      "y": 109.925,
+      "rotation": -90.0,
+      "width": 2.7,
+      "height": 3.5500000000000007,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "R14",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 103.525,
+      "y": 67.125,
+      "rotation": -90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "R21",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 110.495,
+      "y": 48.1675,
+      "rotation": 180.0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C11",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 113.6,
+      "y": 90.01,
+      "rotation": 0,
+      "width": 1.72,
+      "height": 0.8200000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "JP1",
+      "type": "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+      "x": 106.45,
+      "y": 88.225,
+      "rotation": -90.0,
+      "width": 0.7000000000000002,
+      "height": 2.5,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "custom",
+          "x": -0.65,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.5
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "custom",
+          "x": 0.65,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.5
+        }
+      ]
+    },
+    {
+      "ref": "R19",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 113.6,
+      "y": 88.97,
+      "rotation": 0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C28",
+      "type": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 134.97,
+      "y": 80.64,
+      "rotation": 90.0,
+      "width": 1.6500000000000001,
+      "height": 3.1,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        }
+      ]
+    },
+    {
+      "ref": "R12",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 112.235,
+      "y": 65.34,
+      "rotation": 90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C21",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 110.425,
+      "y": 74.925,
+      "rotation": -90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "U4",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 108.07,
+      "y": 50.68,
+      "rotation": 90.0,
+      "width": 2.7,
+      "height": 3.5500000000000007,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "C32",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 157.63,
+      "y": 101.5,
+      "rotation": -90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "R20",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 113.59,
+      "y": 87.93,
+      "rotation": 180.0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "JP2",
+      "type": "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm",
+      "x": 113.42,
+      "y": 67.85,
+      "rotation": 180.0,
+      "width": 2.5,
+      "height": 0.7000000000000002,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "custom",
+          "x": -0.65,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.5
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "custom",
+          "x": 0.65,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 0.5
+        }
+      ]
+    },
+    {
+      "ref": "U3",
+      "type": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "x": 150.0,
+      "y": 106.7,
+      "rotation": 180.0,
+      "width": 7.100000000000001,
+      "height": 4.61,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": 1.905,
+          "width": 1.95,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": 0.635,
+          "width": 1.95,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": -0.635,
+          "width": 1.95,
+          "height": 0.6
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -2.475,
+          "y": -1.905,
+          "width": 1.95,
+          "height": 0.6
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": -1.905,
+          "width": 1.95,
+          "height": 0.6
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": -0.635,
+          "width": 1.95,
+          "height": 0.6
+        },
+        {
+          "num": "7",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": 0.635,
+          "width": 1.95,
+          "height": 0.6
+        },
+        {
+          "num": "8",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 2.475,
+          "y": 1.905,
+          "width": 1.95,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "U12",
+      "type": "Package_TO_SOT_SMD:SOT-23-6",
+      "x": 140.345,
+      "y": 76.83,
+      "rotation": -90.0,
+      "width": 2.7,
+      "height": 3.8,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "C35",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 141.85,
+      "y": 73.14,
+      "rotation": -90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "U7",
+      "type": "Package_TO_SOT_SMD:SOT-23-6",
+      "x": 111.57,
+      "y": 50.7925,
+      "rotation": -90.0,
+      "width": 2.7,
+      "height": 3.8,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "R22",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 112.445,
+      "y": 48.1675,
+      "rotation": 0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "D1",
+      "type": "Diode_SMD:D_SOD-123",
+      "x": 102.775,
+      "y": 87.725,
+      "rotation": 180.0,
+      "width": 4.4,
+      "height": 1.4000000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.65,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 1.2
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.65,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 1.2
+        }
+      ]
+    },
+    {
+      "ref": "Q2",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 143.275,
+      "y": 106.375,
+      "rotation": 0,
+      "width": 3.5500000000000003,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "R10",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 107.2375,
+      "y": 85.525,
+      "rotation": -90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "R11",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 106.2125,
+      "y": 85.525,
+      "rotation": 90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "D7",
+      "type": "Diode_SMD:D_SOD-123",
+      "x": 139.81,
+      "y": 72.29,
+      "rotation": -90.0,
+      "width": 1.4000000000000001,
+      "height": 4.4,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.65,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 1.2
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.65,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 1.2
+        }
+      ]
+    },
+    {
+      "ref": "C27",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 157.64,
+      "y": 103.23,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "R29",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 141.56,
+      "y": 79.87,
+      "rotation": 90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "R24",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 140.8,
+      "y": 109.14,
+      "rotation": -90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C15",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 155.35,
+      "y": 102.09,
+      "rotation": 90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C7",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 107.87,
+      "y": 53.43,
+      "rotation": 0,
+      "width": 2.6500000000000004,
+      "height": 1.15,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C16",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 149.23,
+      "y": 79.84,
+      "rotation": -90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "U6",
+      "type": "Package_TO_SOT_SMD:SOT-23-5",
+      "x": 116.6975,
+      "y": 90.86,
+      "rotation": 180.0,
+      "width": 3.8000000000000007,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "C34",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 143.4,
+      "y": 73.13,
+      "rotation": -90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "R6",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 109.45,
+      "y": 95.24,
+      "rotation": 0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C12",
+      "type": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 118.74,
+      "y": 93.63,
+      "rotation": 180.0,
+      "width": 3.1,
+      "height": 1.6500000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        }
+      ]
+    },
+    {
+      "ref": "C9",
+      "type": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 114.65,
+      "y": 93.62,
+      "rotation": 0,
+      "width": 3.1,
+      "height": 1.65,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        }
+      ]
+    },
+    {
+      "ref": "C19",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 119.695,
+      "y": 110.35,
+      "rotation": 90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C17",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 104.675,
+      "y": 76.925,
+      "rotation": 180.0,
+      "width": 1.72,
+      "height": 0.8200000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "U10",
+      "type": "Package_TO_SOT_SMD:SOT-23-6",
+      "x": 107.775,
+      "y": 75.7,
+      "rotation": 0,
+      "width": 3.8,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "R8",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 145.75,
+      "y": 107.175,
+      "rotation": -90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C39",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 128.27,
+      "y": 106.62,
+      "rotation": -90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "D5",
+      "type": "Diode_SMD:D_SOD-123",
+      "x": 110.2,
+      "y": 89.65,
+      "rotation": 180.0,
+      "width": 4.4,
+      "height": 1.4000000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "rect",
+          "x": -1.65,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 1.2
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "rect",
+          "x": 1.65,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 1.2
+        }
+      ]
+    },
+    {
+      "ref": "C26",
+      "type": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 157.86,
+      "y": 105.03,
+      "rotation": 0,
+      "width": 3.1,
+      "height": 1.65,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        }
+      ]
+    },
+    {
+      "ref": "R3",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 106.6,
+      "y": 95.5,
+      "rotation": 90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "R7",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 109.45,
+      "y": 94.19,
+      "rotation": 0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C1",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 105.275,
+      "y": 94.925,
+      "rotation": -90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C24",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 126.99,
+      "y": 106.07,
+      "rotation": 90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "R18",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 112.26,
+      "y": 61.865,
+      "rotation": -90.0,
+      "width": 0.8400000000000001,
+      "height": 1.76,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "C6",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 106.9875,
+      "y": 83.025,
+      "rotation": 90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "C13",
+      "type": "Capacitor_SMD:C_0805_2012Metric",
+      "x": 118.73,
+      "y": 95.69,
+      "rotation": 180.0,
+      "width": 3.1,
+      "height": 1.6500000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.95,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.45
+        }
+      ]
+    },
+    {
+      "ref": "C38",
+      "type": "Capacitor_SMD:C_0603_1608Metric",
+      "x": 129.76,
+      "y": 109.51,
+      "rotation": -90.0,
+      "width": 1.1500000000000001,
+      "height": 2.6500000000000004,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.775,
+          "y": 0.0,
+          "width": 0.9,
+          "height": 0.95
+        }
+      ]
+    },
+    {
+      "ref": "R30",
+      "type": "Resistor_SMD:R_0805_2012Metric",
+      "x": 114.325,
+      "y": 85.65,
+      "rotation": 180.0,
+      "width": 3.05,
+      "height": 1.6,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9125,
+          "y": 0.0,
+          "width": 1.025,
+          "height": 1.4
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9125,
+          "y": 0.0,
+          "width": 1.025,
+          "height": 1.4
+        }
+      ]
+    },
+    {
+      "ref": "U8",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 122.195,
+      "y": 109.925,
+      "rotation": -90.0,
+      "width": 2.7,
+      "height": 3.5500000000000007,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "C41",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 125.71,
+      "y": 106.6,
+      "rotation": -90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "Q3",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 143.275,
+      "y": 109.9,
+      "rotation": 0,
+      "width": 3.5500000000000003,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "U2",
+      "type": "Package_TO_SOT_SMD:SOT-23-6",
+      "x": 106.225,
+      "y": 98.575,
+      "rotation": 90.0,
+      "width": 2.7,
+      "height": 3.8,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "4",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": -0.95,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "5",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.0,
+          "width": 1.325,
+          "height": 0.6
+        },
+        {
+          "num": "6",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 1.1375,
+          "y": 0.95,
+          "width": 1.325,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "Q8",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 114.735,
+      "y": 61.09,
+      "rotation": 0,
+      "width": 3.5500000000000003,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    },
+    {
+      "ref": "C31",
+      "type": "Capacitor_SMD:C_0402_1005Metric",
+      "x": 139.1,
+      "y": 79.85,
+      "rotation": 90.0,
+      "width": 0.8200000000000001,
+      "height": 1.72,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.48,
+          "y": 0.0,
+          "width": 0.56,
+          "height": 0.62
+        }
+      ]
+    },
+    {
+      "ref": "R1",
+      "type": "Resistor_SMD:R_0402_1005Metric",
+      "x": 112.27,
+      "y": 98.95,
+      "rotation": 0,
+      "width": 1.76,
+      "height": 0.8400000000000001,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.51,
+          "y": 0.0,
+          "width": 0.54,
+          "height": 0.64
+        }
+      ]
+    },
+    {
+      "ref": "Q4",
+      "type": "Package_TO_SOT_SMD:SOT-23",
+      "x": 109.7125,
+      "y": 86.7,
+      "rotation": 0,
+      "width": 3.5500000000000003,
+      "height": 2.7,
+      "pads": [
+        {
+          "num": "1",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": 0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "2",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": -0.9375,
+          "y": -0.95,
+          "width": 1.475,
+          "height": 0.6
+        },
+        {
+          "num": "3",
+          "type": "smd",
+          "shape": "roundrect",
+          "x": 0.9375,
+          "y": 0.0,
+          "width": 1.475,
+          "height": 0.6
+        }
+      ]
+    }
+  ]
+}
